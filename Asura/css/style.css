@@ -1,0 +1,142 @@
+.titulo-img {
+    width: 500px;
+    transition: 0.3s;
+    margin: auto;
+    display: block;
+    filter: drop-shadow(0 0 10px red) drop-shadow(0 0 20px red) drop-shadow(0 0 35px darkred);
+
+}
+
+.titulo-img:hover {
+    transform: scale(1.05);
+}
+
+
+h1 {
+    font-size: 64px;
+    color: rgb(240, 5, 5);
+    font-family: "unbounded", sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 6px auto;
+}
+
+h1:hover {
+    color: rgb(114, 3, 3);
+}
+
+h2 {
+    color: #ddd;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.menu-btn{
+    display: block;
+    width: 250px;
+    text-align: center;
+    margin: 15px auto;
+    padding: 15px;
+
+    background: linear-gradient(45deg,#ff4d00,#ff1a00);
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    border-radius: 40px;
+    border: none;
+
+    box-shadow: 0 0 15px #ff2a00;
+
+    transition: 0.3s;
+}
+
+body {
+    background-image: url("../img/fundo.png");
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.99)),
+        url("../img/fundo.png");
+    z-index: -1;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.menu-btn:hover{
+    transform: scale(1.08);
+    box-shadow:
+        0 0 20px #ff2a00,
+        0 0 40px #ff2a00;
+}
+
+.menu-btn:active{
+    transform: scale(0.95);
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:30px;
+}
+
+.lado {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 80vh;
+    opacity: 0.8;
+    z-index: -1;
+}
+
+.esquerda {
+    left: 45px;
+    height: 650px;
+}
+
+.direita {
+    right: 45px;
+    height: 650px;
+}
+
+.lado {
+    filter: drop-shadow(0 0 20px red);
+}
+
+.lado {
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+    0% {
+        transform: translateY(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateY(-50%) translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(-50%) translateY(0);
+    }
+}
+
+h1 {
+    text-shadow:
+        0 0 10px red,
+        0 0 20px darkred,
+        0 0 40px crimson;
+}
+
+

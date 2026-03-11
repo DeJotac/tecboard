@@ -1,0 +1,178 @@
+.voltar{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: linear-gradient(45deg,#ff2a00,#ff7b00);
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px red;
+}
+
+p{
+    color: white;
+    font-size: 30px;
+}
+
+h1{
+    text-align:center;
+    font-size:60px;
+    color:red;
+    text-shadow:
+    0 0 10px red,
+    0 0 20px darkred,
+    0 0 40px crimson;
+}
+
+h2 {
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    width: auto;
+    text-align: center;
+
+}
+
+h3{
+    font-size: 40px;
+}
+
+ol {
+    color: aliceblue;
+    font-size: 25px;
+    text-align: center;
+    list-style: none;
+
+}
+
+
+
+body {
+    background-image: url("../img/meditação.png");
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6)),
+        url("../img/meditação.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.clan-card{
+    background: rgba(0,0,0,0.7);
+    padding: 25px;
+    margin: 30px auto;
+    width: 300px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.clan-card:hover{
+    transform: scale(1.05);
+}
+
+.mythical h2{
+    color:#ff2e2e;
+}
+
+.legendary h2{
+    color:gold;
+}
+
+.uncommon h2{
+    color:lime;
+}
+
+.common h2{
+    color:silver;
+    font-style: none;
+}
+
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 80%;
+    margin: auto;
+}
+
+.card{
+    background: rgba(0,0,0,0.7);
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.05);
+}
+
+.mythical{
+    border: 2px solid red;
+    box-shadow: 0 0 15px red;
+    animation: mythicalGlow 2s infinite alternate;
+}
+
+@keyframes mythicalGlow{
+    from{
+        box-shadow: 0 0 10px red;
+    }
+    to{
+        box-shadow: 0 0 30px red;
+    }
+}
+
+.mythical h2{
+    color: red;
+}
+
+.legendary{
+    border: 2px solid gold;
+    box-shadow: 0 0 15px gold;
+    animation: legendaryGlow 2s infinite alternate;
+}
+
+@keyframes legendaryGlow{
+    from{
+        box-shadow: 0 0 10px gold;
+    }
+    to{
+        box-shadow: 0 0 25px gold;
+    }
+}
+
+.legendary h2{
+    color: gold;
+}
+
+.uncommon{
+    border: 2px solid lime;
+    box-shadow: 0 0 10px lime;
+}
+
+.uncommon h2{
+    color: lime;
+}
+
+.common{
+    border: 2px solid gray;
+    box-shadow: 0 0 5px gray;
+}
+
+.common h2{
+    color: silver;
+}
+
